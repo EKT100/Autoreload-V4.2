@@ -1,0 +1,1 @@
+This is my own version of Autoreload V3.7, I just named it 4.2. I give all credit to The SWL Channel, as a lot of it's code will be injected in this project. I hope in the future, this will be my next autoreloader for KiwiSDR.
